@@ -1,8 +1,8 @@
 ## Heyyo! Its'me Fanny Wahyu Aprilia 👋
 
 - 🎓 I'm a Data Enthusiast and a mathematics graduate from UIN Syarif Hidayatullah Jakarta
-- 💼 Currently Intern as Data & Analytics at [Binar Academy](https://www.binar.co.id/)
-- 🔬 Data Analytics and Bussiness Intelligence Analyst
+- 💼 Currently as Marketing Sponsorship Analyst at MNC Media 
+- 🔬 Data Analyst and Bussiness Intelligence Analyst
 - 📚 Passionate about unlocking insights and solving problems through Data
 
 
